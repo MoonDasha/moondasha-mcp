@@ -95,6 +95,10 @@ Answers describe tendencies and timing. They never predict death, illness, a chi
 
 The tools ask for birth details and have no name or account field. The server keeps one log row per call and clears the birth details and places in it after 90 days; backups can keep them a while longer. Your conversation stays with your AI app. Details: [privacy policy](https://moondasha.com/privacy) · [data deletion](https://moondasha.com/data-deletion) · [terms](https://moondasha.com/terms).
 
+## Licence
+
+The files in this repository (documentation, configuration and listing files, and the skill) are under the MIT licence; see `LICENSE`. The Moon Dasha MCP server itself is a hosted service whose source code is private.
+
 ## Support
 
 Email contact@moondasha.com. We reply within two working days.

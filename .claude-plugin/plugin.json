@@ -9,5 +9,15 @@
   },
   "homepage": "https://moondasha.com/vedic-astrology-mcp-server",
   "repository": "https://github.com/MoonDasha/moondasha-mcp",
-  "keywords": ["vedic astrology", "jyotish", "kundli", "panchang", "dasha", "guna milan", "mcp"]
+  "keywords": [
+    "vedic astrology",
+    "jyotish",
+    "kundli",
+    "panchang",
+    "dasha",
+    "guna milan",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://moondasha.com/privacy",
+  "license": "MIT"
 }
