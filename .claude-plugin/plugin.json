@@ -1,0 +1,13 @@
+{
+  "name": "moondasha",
+  "version": "1.0.0",
+  "description": "Vedic astrology from Moon Dasha: birth charts, 26 divisional charts, seven dasha systems, Shadbala, yogas, transits, Sade Sati, Panchang and Guna Milan, with a skill that reads the results.",
+  "author": {
+    "name": "Moon Dasha",
+    "email": "contact@moondasha.com",
+    "url": "https://moondasha.com"
+  },
+  "homepage": "https://moondasha.com/vedic-astrology-mcp-server",
+  "repository": "https://github.com/MoonDasha/moondasha-mcp",
+  "keywords": ["vedic astrology", "jyotish", "kundli", "panchang", "dasha", "guna milan", "mcp"]
+}

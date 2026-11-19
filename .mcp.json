@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "moondasha": {
+      "type": "http",
+      "url": "https://api.moondasha.com/mcp"
+    }
+  }
+}

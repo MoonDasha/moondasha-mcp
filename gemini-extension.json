@@ -1,0 +1,10 @@
+{
+  "name": "moondasha",
+  "version": "1.0.0",
+  "description": "Vedic astrology from Moon Dasha: birth charts, 26 divisional charts, seven dasha systems, Shadbala, yogas, transits, Sade Sati, Panchang and Guna Milan. Remote, no API key.",
+  "mcpServers": {
+    "moondasha": {
+      "httpUrl": "https://api.moondasha.com/mcp"
+    }
+  }
+}
