@@ -6,7 +6,7 @@ A free, remote MCP server for Vedic astrology (Jyotish). Add one URL to Claude, 
 https://api.moondasha.com/mcp
 ```
 
-Streamable HTTP, no authentication. ChatGPT and Codex use `https://api.moondasha.com/mcp/openai`, the same tools with the card setting OpenAI requires. Full guide: **https://moondasha.com/vedic-astrology-mcp-server**
+Streamable HTTP, no authentication. Codex uses `https://api.moondasha.com/mcp/openai`, the same tools with the card setting OpenAI requires, and ChatGPT adds Moon Dasha as a plugin (see Connect). Full guide: **https://moondasha.com/vedic-astrology-mcp-server**
 
 This repository holds the server's documentation, its directory listing files (`server.json`, `gemini-extension.json`, `.mcp.json`, `.claude-plugin/plugin.json`) and a skill that helps an AI app read the results (`skills/vedic-astrology-with-moon-dasha/`). The server's source code isn't published here.
 
@@ -60,7 +60,7 @@ Positions come from the Swiss Ephemeris with the Lahiri ayanamsha by default; 12
 
 **Claude** (web or desktop): open [Moon Dasha in Claude's connector directory](https://claude.ai/directory/moon-dasha-vedic-astrology) and select Connect to Claude or Add, whichever the page shows. Moon Dasha needs no sign-in of its own, so it connects straight away. In a chat, open the + menu, choose Connectors and turn Moon Dasha on. On Team and Enterprise plans, request it from an Owner until your organization adds it.
 
-**ChatGPT** (web): open Plugins, select +, then Add custom MCP server. Name it Moon Dasha, paste `https://api.moondasha.com/mcp/openai` (ChatGPT's own address) and choose no authentication. In a chat, type @ and pick Moon Dasha.
+**ChatGPT** (web): open [Moon Dasha in ChatGPT's plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6afefffeead081919400134a9475a5b7), sign in to ChatGPT if it asks, and select Connect. Moon Dasha needs no sign-in of its own, so there's no account to link. In a chat, type @ and pick Moon Dasha Vedic Astrology, or just ask about your chart. On Enterprise and Edu workspaces, an admin turns plugins on first. Once connected, it works in the ChatGPT mobile app too.
 
 **Gemini** (web, personal Google account): on gemini.google.com open Customize, then Connectors. Select Custom, paste the URL, accept the custom-app notice and select Connect. In a chat, type @ and pick Moon Dasha.
 
